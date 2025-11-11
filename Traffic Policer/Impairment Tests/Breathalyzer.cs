@@ -205,7 +205,7 @@ namespace Traffic_Policer.Impairment_Tests
                 return PedAlcoholLevelReadings[ped.Handle];
             }
             float reading = 0;
-            if (TrafficPolicerHandler.rnd.Next(1, 101) <= TrafficPolicerHandler.FailToProvideChance)
+            if (TrafficPolicerHandler.rnd.Next(1, 101) <= Settings.FailToProvideChance)
             {
                 reading = -1;
             }
